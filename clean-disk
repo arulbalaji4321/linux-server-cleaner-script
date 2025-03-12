@@ -1,0 +1,4 @@
+#!/bin/bash
+
+journalctl --disk-usage  #checks disk size used by journal
+journalctl --vacuum-time=3d #deletes journal older than 3 days
